@@ -1,0 +1,20 @@
+#include <stdio.h>
+
+int total(int m1, int m2, int m3) {
+    return m1 + m2 + m3;
+}
+
+float average(int t) {
+    return t / 3.0;
+}
+
+int main() {
+    int m1, m2, m3;
+    printf("Enter 3 marks: ");
+    scanf("%d %d %d", &m1, &m2, &m3);
+
+    int t = total(m1, m2, m3);  // marks passed as arguments
+    printf("Total: %d\n", t);
+    printf("Average: %.2f\n", average(t));
+    return 0;
+}
